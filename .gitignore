@@ -1,0 +1,10 @@
+venv/
+dataset/
+datasets/
+models/
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.wav
+*.mp4
